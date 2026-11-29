@@ -30,7 +30,7 @@ devDependencies:
     version: 8.1.0
   autoprefixer:
     specifier: 10.7.1
-    version: 10.7.1(postcss@8.5.33)
+    version: 10.7.1(postcss@8.5.34)
   babel-loader:
     specifier: 10.1.1
     version: 10.1.1(@babel/core@8.1.4)(webpack@5.113.0)
@@ -42,7 +42,7 @@ devDependencies:
     version: 7.1.5(webpack@5.113.0)
   cssnano:
     specifier: 9.9.0
-    version: 9.9.0(postcss@8.5.33)
+    version: 9.9.0(postcss@8.5.34)
   file-loader:
     specifier: 6.2.0
     version: 6.2.0(webpack@5.113.0)
@@ -53,14 +53,14 @@ devDependencies:
     specifier: 1.0.0
     version: 1.0.0(webpack@5.113.0)
   postcss:
-    specifier: 8.5.33
-    version: 8.5.33
+    specifier: 8.5.34
+    version: 8.5.34
   postcss-loader:
     specifier: 8.2.2
-    version: 8.2.2(postcss@8.5.33)(webpack@5.113.0)
+    version: 8.2.2(postcss@8.5.34)(webpack@5.113.0)
   webpack:
     specifier: 5.113.0
-    version: 5.113.0(cssnano@9.9.0)(postcss@8.5.33)(webpack-cli@7.3.1)
+    version: 5.113.0(cssnano@9.9.0)(postcss@8.5.34)(webpack-cli@7.3.1)
   webpack-cli:
     specifier: 7.3.1
     version: 7.3.1(webpack-dev-server@6.1.0)(webpack@5.113.0)
@@ -3429,7 +3429,7 @@ packages:
     resolution: {integrity: sha512-8eLCg00W9pIRZSB781UUX/H6Oskmm8xloZfr09lz5bikRpBVDlJ3hRVuxxP1SxcwsEYfJ4IU8Q19Y8/893r3rQ==}
     dev: false
 
-  /autoprefixer@10.7.1(postcss@8.5.33):
+  /autoprefixer@10.7.1(postcss@8.5.34):
     resolution: {integrity: sha512-31gytPEDUG/d6BMWYKP32EyyLmA0fxcR1sRuLsaOXrxq4qNVFcRLx9SUuWRqqoNzpynlxcyDHvCuOMjnWNJ9mQ==}
     engines: {node: ^10 || ^12 || >=14}
     hasBin: true
@@ -3440,7 +3440,7 @@ packages:
       caniuse-lite: 1.0.30001829
       fraction.js: 5.3.4
       picocolors: 1.1.1
-      postcss: 8.5.33
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
     dev: true
 
@@ -3459,7 +3459,7 @@ packages:
     dependencies:
       '@babel/core': 8.1.4
       find-up: 5.0.0
-      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.33)(webpack-cli@7.3.1)
+      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.34)(webpack-cli@7.3.1)
     dev: true
 
   /babel-plugin-polyfill-corejs2@0.4.15(@babel/core@7.29.7):
@@ -3768,7 +3768,7 @@ packages:
       schema-utils: 4.3.3
       serialize-javascript: 7.0.4
       tinyglobby: 0.2.12
-      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.33)(webpack-cli@7.3.1)
+      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.34)(webpack-cli@7.3.1)
     dev: true
 
   /core-js-compat@3.48.0:
@@ -3819,15 +3819,15 @@ packages:
       webpack:
         optional: true
     dependencies:
-      icss-utils: 5.1.0(postcss@8.5.33)
-      postcss: 8.5.33
-      postcss-modules-extract-imports: 3.1.0(postcss@8.5.33)
-      postcss-modules-local-by-default: 4.0.5(postcss@8.5.33)
-      postcss-modules-scope: 3.2.0(postcss@8.5.33)
-      postcss-modules-values: 4.0.0(postcss@8.5.33)
+      icss-utils: 5.1.0(postcss@8.5.34)
+      postcss: 8.5.34
+      postcss-modules-extract-imports: 3.1.0(postcss@8.5.34)
+      postcss-modules-local-by-default: 4.0.5(postcss@8.5.34)
+      postcss-modules-scope: 3.2.0(postcss@8.5.34)
+      postcss-modules-values: 4.0.0(postcss@8.5.34)
       postcss-value-parser: 4.2.0
       semver: 7.8.5
-      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.33)(webpack-cli@7.3.1)
+      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.34)(webpack-cli@7.3.1)
     dev: true
 
   /css-select@4.1.3:
@@ -3882,7 +3882,7 @@ packages:
     hasBin: true
     dev: true
 
-  /cssnano@9.9.0(postcss@8.5.33):
+  /cssnano@9.9.0(postcss@8.5.34):
     resolution: {integrity: sha512-JS914Th2NRk2979JHJvbE3UjPtLmyXtPnr23NNul9BOQwEt9r/A2aM1STrKtKHAPc3XRaUDwMoqkXnjEpgHkAw==}
     engines: {node: ^22.22.3 || ^24.15.0 || >=26.0}
     peerDependencies:
@@ -3892,8 +3892,8 @@ packages:
       '@csstools/css-tokenizer': 4.0.2
       browserslist: 4.29.3
       caniuse-api: 4.0.0
-      postcss: 8.5.33
-      postcss-calc: 11.2.2(postcss@8.5.33)
+      postcss: 8.5.34
+      postcss-calc: 11.2.2(postcss@8.5.34)
     dev: true
 
   /csso@5.0.5:
@@ -4228,7 +4228,7 @@ packages:
     dependencies:
       loader-utils: 2.0.0
       schema-utils: 3.1.1
-      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.33)(webpack-cli@7.3.1)
+      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.34)(webpack-cli@7.3.1)
     dev: true
 
   /fill-range@7.1.1:
@@ -4395,7 +4395,7 @@ packages:
       lodash: 4.17.21
       pretty-error: 4.0.0
       tapable: 2.3.3
-      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.33)(webpack-cli@7.3.1)
+      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.34)(webpack-cli@7.3.1)
     dev: true
 
   /htmlparser2@6.1.0:
@@ -4458,13 +4458,13 @@ packages:
       safer-buffer: 2.1.2
     dev: true
 
-  /icss-utils@5.1.0(postcss@8.5.33):
+  /icss-utils@5.1.0(postcss@8.5.34):
     resolution: {integrity: sha512-soFhflCVWLfRNOPU3iv5Z9VUdT44xFRbzjLsEzSr5AQmgqPMTHdU3PMT1Cf1ssx8fLNJDA1juftYl+PUcv3MqA==}
     engines: {node: ^10 || ^12 || >= 14}
     peerDependencies:
       postcss: ^8.1.0
     dependencies:
-      postcss: 8.5.33
+      postcss: 8.5.34
     dev: true
 
   /import-fresh@3.3.0:
@@ -4786,11 +4786,11 @@ packages:
       loader-utils: 2.0.0
       normalize-url: 1.9.1
       schema-utils: 3.1.1
-      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.33)(webpack-cli@7.3.1)
+      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.34)(webpack-cli@7.3.1)
       webpack-sources: 1.4.3
     dev: true
 
-  /minimizer-webpack-plugin@5.14.1(cssnano@9.9.0)(postcss@8.5.33)(webpack@5.113.0):
+  /minimizer-webpack-plugin@5.14.1(cssnano@9.9.0)(postcss@8.5.34)(webpack@5.113.0):
     resolution: {integrity: sha512-qsfTb5Ao4nre9krFweqj8k5bVU7KxgsP4WkLO/ITTuiJkbitCzYBY+Aum5KTKRhY0wDr8VJ1RILsTCSUtPd1kQ==}
     engines: {node: '>= 10.13.0'}
     peerDependencies:
@@ -4845,12 +4845,12 @@ packages:
       uglify-js:
         optional: true
     dependencies:
-      cssnano: 9.9.0(postcss@8.5.33)
+      cssnano: 9.9.0(postcss@8.5.34)
       jest-worker: 27.5.1
-      postcss: 8.5.33
+      postcss: 8.5.34
       schema-utils: 4.8.5(webpack@5.113.0)
       terser: 5.51.2
-      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.33)(webpack-cli@7.3.1)
+      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.34)(webpack-cli@7.3.1)
     dev: true
 
   /moment@2.29.1:
@@ -5084,17 +5084,17 @@ packages:
       tslib: 2.8.1
     dev: true
 
-  /postcss-calc@11.2.2(postcss@8.5.33):
+  /postcss-calc@11.2.2(postcss@8.5.34):
     resolution: {integrity: sha512-wSquceGIY20fnsXcdIYtzW0r34aoXlT6iDYpYKpgR5Ax/KCZMDteE54Z+4Ee24ryYkjnRU5F3cxvhRfNp6t5VA==}
     engines: {node: ^22.22.3 || ^24.15 || >=26.0}
     peerDependencies:
       postcss: ^8.5.28
     dependencies:
       '@csstools/css-tokenizer': 4.0.2
-      postcss: 8.5.33
+      postcss: 8.5.34
     dev: true
 
-  /postcss-loader@8.2.2(postcss@8.5.33)(webpack@5.113.0):
+  /postcss-loader@8.2.2(postcss@8.5.34)(webpack@5.113.0):
     resolution: {integrity: sha512-NMFUxyFeNHdQSnK0wewFwnkYwsjmohSZzGUBTjcxPMJzOOf7BVANeU8rljwkfjuWhZVRSGgCaXwV6YSkfETeyg==}
     engines: {node: '>= 18.12.0'}
     peerDependencies:
@@ -5109,52 +5109,52 @@ packages:
     dependencies:
       cosmiconfig: 9.0.0
       jiti: 2.5.1
-      postcss: 8.5.33
+      postcss: 8.5.34
       semver: 7.8.5
-      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.33)(webpack-cli@7.3.1)
+      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.34)(webpack-cli@7.3.1)
     transitivePeerDependencies:
       - typescript
     dev: true
 
-  /postcss-modules-extract-imports@3.1.0(postcss@8.5.33):
+  /postcss-modules-extract-imports@3.1.0(postcss@8.5.34):
     resolution: {integrity: sha512-k3kNe0aNFQDAZGbin48pL2VNidTF0w4/eASDsxlyspobzU3wZQLOGj7L9gfRe0Jo9/4uud09DsjFNH7winGv8Q==}
     engines: {node: ^10 || ^12 || >= 14}
     peerDependencies:
       postcss: ^8.1.0
     dependencies:
-      postcss: 8.5.33
+      postcss: 8.5.34
     dev: true
 
-  /postcss-modules-local-by-default@4.0.5(postcss@8.5.33):
+  /postcss-modules-local-by-default@4.0.5(postcss@8.5.34):
     resolution: {integrity: sha512-6MieY7sIfTK0hYfafw1OMEG+2bg8Q1ocHCpoWLqOKj3JXlKu4G7btkmM/B7lFubYkYWmRSPLZi5chid63ZaZYw==}
     engines: {node: ^10 || ^12 || >= 14}
     peerDependencies:
       postcss: ^8.1.0
     dependencies:
-      icss-utils: 5.1.0(postcss@8.5.33)
-      postcss: 8.5.33
+      icss-utils: 5.1.0(postcss@8.5.34)
+      postcss: 8.5.34
       postcss-selector-parser: 6.0.16
       postcss-value-parser: 4.2.0
     dev: true
 
-  /postcss-modules-scope@3.2.0(postcss@8.5.33):
+  /postcss-modules-scope@3.2.0(postcss@8.5.34):
     resolution: {integrity: sha512-oq+g1ssrsZOsx9M96c5w8laRmvEu9C3adDSjI8oTcbfkrTE8hx/zfyobUoWIxaKPO8bt6S62kxpw5GqypEw1QQ==}
     engines: {node: ^10 || ^12 || >= 14}
     peerDependencies:
       postcss: ^8.1.0
     dependencies:
-      postcss: 8.5.33
+      postcss: 8.5.34
       postcss-selector-parser: 6.0.16
     dev: true
 
-  /postcss-modules-values@4.0.0(postcss@8.5.33):
+  /postcss-modules-values@4.0.0(postcss@8.5.34):
     resolution: {integrity: sha512-RDxHkAiEGI78gS2ofyvCsu7iycRv7oqw5xMWn9iMoR0N/7mf9D50ecQqUo5BZ9Zh2vH4bCUR/ktCqbB9m8vJjQ==}
     engines: {node: ^10 || ^12 || >= 14}
     peerDependencies:
       postcss: ^8.1.0
     dependencies:
-      icss-utils: 5.1.0(postcss@8.5.33)
-      postcss: 8.5.33
+      icss-utils: 5.1.0(postcss@8.5.34)
+      postcss: 8.5.34
     dev: true
 
   /postcss-selector-parser@6.0.16:
@@ -5169,13 +5169,13 @@ packages:
     resolution: {integrity: sha512-1NNCs6uurfkVbeXG4S8JFT9t19m45ICnif8zWLd5oPSZ50QnwMfK+H3jv408d4jw/7Bttv5axS5IiHoLaVNHeQ==}
     dev: true
 
-  /postcss@8.5.33:
-    resolution: {integrity: sha512-RVHEU9/Pp1Fnjr/MpAJsZoADukCKhfIi15OunEYiGktIkYLkPVvC1sioWolGDS7XByMTx9m/IGbro0Js13zhnQ==}
+  /postcss@8.5.34:
+    resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
     engines: {node: ^10 || ^12 || >=14}
     dependencies:
       nanoid: 3.3.20
       picocolors: 1.1.1
-      source-map-js: 1.2.2
+      source-map-js: 1.2.4
     dev: true
 
   /powershell-utils@0.1.0:
@@ -5919,7 +5919,7 @@ packages:
       ajv: 8.20.0
       ajv-formats: 3.0.1(ajv@8.20.0)
       ajv-keywords: 5.1.0(ajv@8.20.0)
-      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.33)(webpack-cli@7.3.1)
+      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.34)(webpack-cli@7.3.1)
     dev: true
 
   /schema-utils@4.8.5(webpack@5.113.0):
@@ -5936,7 +5936,7 @@ packages:
       ajv: 8.20.0
       ajv-formats: 3.0.1(ajv@8.20.0)
       ajv-keywords: 5.1.0(ajv@8.20.0)
-      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.33)(webpack-cli@7.3.1)
+      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.34)(webpack-cli@7.3.1)
     dev: true
 
   /scroll-into-view-if-needed@2.2.28:
@@ -6096,6 +6096,11 @@ packages:
   /source-map-js@1.2.2:
     resolution: {integrity: sha512-KGj/8Y43x35aZVDtt+J4mK1hoLGHULMYfSkODJNQjNDC3oW1PqPoxMwo0pLUsWM/UEGzON/NxeHywEfNXNP3Vw==}
     engines: {node: '>=0.10.0'}
+    dev: true
+
+  /source-map-js@1.2.4:
+    resolution: {integrity: sha512-J7ZjMvHd9O1fcT/5V09QWaaSl2BbWx3F6O08spde82Namf9UB0GxRVIPiNbVsdKkoizHiSpTodo3vp2bAy91MA==}
+    engines: {node: '>=6.0.0'}
     dev: true
 
   /source-map-support@0.5.20:
@@ -6398,7 +6403,7 @@ packages:
       envinfo: 7.21.0
       interpret: 3.1.1
       rechoir: 1.0.0
-      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.33)(webpack-cli@7.3.1)
+      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.34)(webpack-cli@7.3.1)
       webpack-dev-server: 6.1.0(webpack-cli@7.3.1)(webpack@5.113.0)
       webpack-merge: 6.0.1
     dev: true
@@ -6416,7 +6421,7 @@ packages:
       mime-db: 1.54.0
       range-parser: 1.3.0
       schema-utils: 4.8.1(webpack@5.113.0)
-      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.33)(webpack-cli@7.3.1)
+      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.34)(webpack-cli@7.3.1)
     optionalDependencies:
       ws: 8.21.0
     transitivePeerDependencies:
@@ -6459,7 +6464,7 @@ packages:
       selfsigned: 5.5.0
       serve-index: 1.9.2
       tinyglobby: 0.2.17
-      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.33)(webpack-cli@7.3.1)
+      webpack: 5.113.0(cssnano@9.9.0)(postcss@8.5.34)(webpack-cli@7.3.1)
       webpack-cli: 7.3.1(webpack-dev-server@6.1.0)(webpack@5.113.0)
       webpack-dev-middleware: 8.5.0(webpack@5.113.0)
       ws: 8.21.0
@@ -6490,7 +6495,7 @@ packages:
     engines: {node: '>=10.13.0'}
     dev: true
 
-  /webpack@5.113.0(cssnano@9.9.0)(postcss@8.5.33)(webpack-cli@7.3.1):
+  /webpack@5.113.0(cssnano@9.9.0)(postcss@8.5.34)(webpack-cli@7.3.1):
     resolution: {integrity: sha512-q54iF0LNaAAdLEt3al9qMXC2zARvcx7LVKjHp+ExjCRkGx0M8TmawGHAXykXwofWzxhNzPTAh3kLVXvNg0El4A==}
     engines: {node: '>=10.13.0'}
     hasBin: true
@@ -6511,7 +6516,7 @@ packages:
       events: 3.3.0
       graceful-fs: 4.2.11
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.14.1(cssnano@9.9.0)(postcss@8.5.33)(webpack@5.113.0)
+      minimizer-webpack-plugin: 5.14.1(cssnano@9.9.0)(postcss@8.5.34)(webpack@5.113.0)
       schema-utils: 4.8.5(webpack@5.113.0)
       tapable: 2.3.4
       watchpack: 2.6.4
